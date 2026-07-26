@@ -47,3 +47,11 @@ models/*.onnx
 output/
 build/
 dist/
+
+archive (2)/
+data/*.csv
+*.csv
+*.zip
+*.parquet
+*.pkl
+*.joblib
